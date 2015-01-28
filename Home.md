@@ -1,9 +1,3 @@
-Select a Wall and start the Brawl!
---------
-
-**Brawl4Honor** Is an android implementation of the famous game "Kamertjeverhuur" / Sticks 'n' Boxes.
-During the project multiple milestones had to be implemented which ill note down in chronological order.
-
 > ###Functional Design
 
 First part of the course was the creation of a functional design regarding the application which we were going to create.
