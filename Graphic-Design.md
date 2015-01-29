@@ -3,3 +3,10 @@ The first step in creating a million dollar application is stealing an old idea,
 
 >**Main Menu**  
 ![Main Menu](http://i.imgur.com/Yzndql1.png)
+
+>**Offline Activity**
+![Offline Activity](http://i.imgur.com/naBkPiq.png)
+
+>**Online Activity**
+![Online Activity](http://i.imgur.com/8b2iO9T.png)
+
