@@ -1,0 +1,1 @@
+During each project you face difficulties especially during those projects in which you expect none.
