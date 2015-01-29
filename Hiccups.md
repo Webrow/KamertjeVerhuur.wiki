@@ -1,1 +1,2 @@
-During each project you face difficulties especially during those projects in which you expect none.
+> Each project knows difficulties, when you don't expect them they seem impossibilities. ~Random programmer.
+--------
