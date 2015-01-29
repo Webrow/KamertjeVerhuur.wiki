@@ -2,3 +2,4 @@
 **2** [Functional Design](https://github.com/Webrow/KamertjeVerhuur/wiki/Functional-Design)  
 **3** [Graphic Design](https://github.com/Webrow/KamertjeVerhuur/wiki/Graphic-Design)  
 **4** [Coding Project](https://github.com/Webrow/KamertjeVerhuur/wiki/Coding-Project)
+**5** [Hiccups](https://github.com/Webrow/KamertjeVerhuur/wiki/Hiccups)
